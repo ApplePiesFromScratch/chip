@@ -2,6 +2,8 @@
 
 [![check](https://github.com/ApplePiesFromScratch/chip/actions/workflows/check.yml/badge.svg)](https://github.com/ApplePiesFromScratch/chip/actions/workflows/check.yml)
 
+By James Pugmire. Formalised in Lean, Python and C with Claude (Anthropic) under his direction; see [Authorship](https://github.com/ApplePiesFromScratch/framework/blob/main/AUTHORSHIP.md).
+
 This repo teaches an AI (and the people working with it) one method for building on microcontrollers: a calculus of
 readings (value; rate) with no independent variable, whole numbers on the chip, kept quantities moved and never set, a
 named refusal (theta) where a question has nothing to land on, and claims that come with kill lines and witnesses. It
@@ -50,5 +52,14 @@ until it runs on a board. Each demo's README carries its own record.
   a C tape checked against them.
 - **physics:** relational mechanics.
 - **rigor:** the instruments for testing claims.
+
+## Authorship
+
+The model is James Pugmire's: Propagation Logic (V, G, θ and the operator P/G→Q), the rate calculus with no
+independent variable, de-reification, the error mechanics, relational mechanics and the useful pattern, and the
+pedagogy. He built the logic and the calculus first, as an independent researcher. The formalisation in Lean, Python
+and C was produced with Claude (Anthropic), working as the implementation tool under his direction: he set the rules,
+predicted where errors would enter, and caught the reifications the model kept reintroducing. The planted faults,
+sealed kill lines and audits here are his method for catching them. Full statement: [AUTHORSHIP.md](https://github.com/ApplePiesFromScratch/framework/blob/main/AUTHORSHIP.md).
 
 The method, the workbooks, the useful pattern and the sketches are James Pugmire's. MIT (see LICENSE).
