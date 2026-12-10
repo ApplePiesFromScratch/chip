@@ -25,8 +25,8 @@ value, which is what this repo's theta refuses.
 ## What PL-LEAN adds, and what it means on a chip
 
 - **A backward sweep.** Send a seed against the arrows of a graph of pins, +, × and /, and it gives the same rates as
-  isolating each pin and mixing forward. This is proved for every graph (known elsewhere as reverse-mode
-  differentiation). A C tape (int64, no heap, no float) agrees with Lean and Python on 300 graphs.
+  isolating each pin and mixing forward. This is proved for every graph. Its outputs agree with reverse-mode
+  differentiation's; what each takes as primitive differs (rigor `docs/CONFLATIONS.md` M3). A C tape (int64, no heap, no float) agrees with Lean and Python on 300 graphs.
 - **Division by "a ratio is formed only between two readings".** Nodes carry a top and a bottom; a division swaps
   them; the one ratio is read at the end. Theta must still be checked at every division node: in 1/(1/0) the zero
   lands in a top, and a ratio read only at the end prints 0 where there is no value. Proved in Lean and shown in C.

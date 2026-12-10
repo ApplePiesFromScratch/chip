@@ -22,7 +22,9 @@ command fails, that is information; log it and work out why before going on.
    board. Tier every claim (FORCED, EMPIRICAL, CONDITIONAL, STIPULATED, PRESUMED, UNPAID).
 10. **Never claim "impossible".** Say what was built, how it was checked, and which parts are known techniques.
 11. **Use the book's words:** reading, value, rate slot, isolate, mix, rate, theta, rule, carry, latch, heading, cut,
-    mouth, books. Do not rename them as dual numbers, autodiff, limits or reals; say which part is known elsewhere.
+    mouth, books. Do not rename them as dual numbers, autodiff, limits or reals. Where outputs agree with a method
+    elsewhere, say which outputs agree, on what inputs, and what each takes as primitive: agreement never makes two
+    methods one (rigor `docs/RIGOR.md` rule 10). `tools/idlint.py` checks the wording.
 12. **Refused words:** `living`, `alive`, `organism`, `creature`, `being` (as a noun), `entity`, `entities`, `chaos`,
     `intelligence`. Replace each with the relation it stood for. `tools/wordlint.py` checks docs.
 13. **James's board reports outrank** the emulator, the desk and every model. Log them open; do not argue.

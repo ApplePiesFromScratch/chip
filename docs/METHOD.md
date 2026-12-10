@@ -54,7 +54,7 @@ rate(x*x, still 5) = THETA
 
 **No independent variable.** The project's first rule. Nothing is a function of t. Things change because a rate is latched into a value, one step at a time. A counter is fine, because it counts latches. `pos = f(t)` is not.
 
-**Use the book's words.** Reading, value, rate slot, isolate, mix, rate, theta, rule, carry, latch, heading, cut, mouth. Do not rename them as automatic differentiation, dual numbers, limits or reals. Where the arithmetic coincides with an outside field, say which part is known and leave the words alone (START_HERE §1).
+**Use the book's words.** Reading, value, rate slot, isolate, mix, rate, theta, rule, carry, latch, heading, cut, mouth. Do not rename them as automatic differentiation, dual numbers, limits or reals. Where outputs agree with an outside field's, say which outputs agree and on what inputs, name what each side takes as primitive, and leave the words alone (START_HERE §1). Agreeing outputs never make two methods one (rigor `docs/RIGOR.md` rule 10).
 
 **Read critically.** Unit 13's Demonstration 2 says "Unit 4's shortfall construction"; the construction is Unit 10's. CI 95 found that `when` written as −r/v was the wrong way up; the book's own example gives −v/r. The material is a witness like any other.
 
@@ -466,7 +466,7 @@ Record EMPIRICAL as **absent** when nothing has been printed or run on a board, 
 - put float beside it;
 - search small whole numbers exhaustively (the 64-step ring came from one; so did the proof that no other rational ring closes, CI 96);
 - find the rule's natural container (1,800 digits of π lived in the screen buffer, CI 114);
-- redo a known technique in the book's moves, and say which part is known;
+- redo a known technique in the book's moves, and say which outputs agree and what each method takes as primitive;
 - reproduce a peer before agreeing (CI 40);
 - let James's words correct the model.
 

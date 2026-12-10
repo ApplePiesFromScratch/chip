@@ -72,7 +72,7 @@ Doc names refer to the project; rows marked **here** were found while building t
 |---|---|---|
 | J1 | a board report was argued with | log it open; look for what the emulator does not model |
 | J2 | his request for a demo experts can't explain by their tools was turned into a fixed claim and argued with | do not reify the request; build what his tools explain |
-| J3 | outside names (dual numbers, autodiff, limits) used for the book's moves | the book's words; say which part is known elsewhere |
+| J3 | outside names (dual numbers, autodiff, limits) used for the book's moves, or agreeing outputs written as one method | the book's words; which outputs agree, on what inputs, and what each takes as primitive |
 | J4 | "impossible otherwise" claimed | never; say what was built and how it was checked |
 
 ## 6. The pattern under all of it

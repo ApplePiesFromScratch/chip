@@ -1,6 +1,6 @@
 # The missing simple machine: the lever, with its carry
 
-The simple machine computing doesn't have is the **lever**: a stored ratio between a change here and a change there, carried with every value, together with the set of sources the value has ever touched. A computer holds values (nouns). Every assignment throws away how the value moves with what made it (the verbs). Most of the tooling built since then is a reconstruction of the relation that assignment threw away.
+The simple machine computing doesn't have is the **lever**: a stored ratio between a change here and a change there, carried with every value, together with the set of sources the value has ever touched. A computer holds values (nouns). Every assignment throws away how the value moves with what made it (the verbs). Much of the tooling built since then answers questions that relation would have answered.
 
 `python3 lever.py` (beside this file; exact fractions, one pass) runs a ten-line quote calculation. From the same reading it answers four questions that computing answers with four separate machines:
 
@@ -47,11 +47,11 @@ The industry joke names three hard things: cache invalidation, naming, and off-b
 
 That is a mapping, not a proof.
 
-Each field rebuilt one projection of the slot — a boolean, a set, a timestamp, a gradient — and treats its problem as its own. That is the Dunning-Kruger shape: each projection is competent inside its own cut and blind to the others.
+Each field answers one of these questions with its own primitive (a boolean, a set, a timestamp, a gradient) and treats its problem as its own. The slot gives all four answers from one set of primitives. On the script's cases the answers agree; the fields' methods are not the slot, and nothing here says they are.
 
 ## Known, and not claimed
 
-Forward-mode carried derivatives (dual numbers), taint analysis, incremental computation and reversible computing each exist, and their parts are not new here. The claim is narrower: they are one slot with three states plus a carry, and building them as separate tools is the gap.
+Forward-mode automatic differentiation, dual numbers, taint analysis, incremental computation and reversible computing each exist, each with its own primitives, and their answers on these cases are not new here. The claim is narrower: one slot with three states plus a carry gives all of those answers from one set of primitives, and building separate tools for them is the gap.
 
 ## Limits and kill lines
 

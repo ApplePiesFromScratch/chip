@@ -55,7 +55,8 @@ procedure, in the order you do it. `docs/METHOD.md` sections 4, 9 and 10 hold th
     absent when nothing ran on a board.
 20. **A board report outranks the emulator and every model.** Log it as open and look for what the emulator does not
     model. Do not argue with it.
-21. **Never claim "impossible".** Say what was built, how it was checked, and which parts are known techniques.
+21. **Never claim "impossible".** Say what was built, how it was checked, and which outputs agree with known techniques.
+    Agreeing outputs never make two methods one: name what each takes as primitive.
 22. **Prior art, named,** and the narrow claim of what is new. Not finding it is not proof it does not exist.
 
 ## 5. The ledger

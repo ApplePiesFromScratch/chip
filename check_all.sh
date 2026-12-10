@@ -17,6 +17,10 @@ run "lesson blocks are comments only (tools/lessons.py verify)" python3 tools/le
 run "refused words (tools/wordlint.py)"                         python3 tools/wordlint.py
 printf 'the chaos of it\n' > /tmp/_lint_plant.md
 if python3 tools/wordlint.py /tmp/_lint_plant.md >/dev/null 2>&1; then bad "word lint catches a planted refused word"; else ok "word lint catches a planted refused word"; fi
+run "agreeing outputs are not one method (tools/idlint.py)"     python3 tools/idlint.py
+run "identity lint catches its planted sentences"               python3 tools/idlint.py --plant
+printf 'The sweep is known else''where as backpropagation.\n' > /tmp/_id_plant.md
+if python3 tools/idlint.py /tmp/_id_plant.md >/dev/null 2>&1; then bad "identity lint catches a planted file"; else ok "identity lint catches a planted file"; fi
 run "ledger chain (tools/ledger.py verify)"                     python3 tools/ledger.py verify
 cp ledger/ledger.jsonl /tmp/_led_plant.jsonl; python3 tools/ledger.py add self "plant" --ledger /tmp/_led_plant.jsonl >/dev/null
 python3 tools/ledger.py add self "plant 2" --ledger /tmp/_led_plant.jsonl >/dev/null; sed -i '1s/"text": "/"text": "EDITED /' /tmp/_led_plant.jsonl

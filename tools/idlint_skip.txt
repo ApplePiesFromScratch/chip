@@ -1,0 +1,3 @@
+# idlint skips: path  # reason
+workbook/EVERY_NUMBER_IS_A_RULE_CONSOLIDATED.md  # James's workbook, verbatim; these lines warn against the error
+workbook/sources/  # the workbook's verbatim sources
