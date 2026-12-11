@@ -1,7 +1,8 @@
-# Rigor: the procedure every claim in this repo goes through
+# Rigor: the steps each claim in this repo is run through
 
-A claim here is a relation that should hold, with its books, and the list of contexts it was run in. This file is the
-procedure, in the order you do it. `docs/METHOD.md` sections 4, 9 and 10 hold the reasons and the project's cases.
+A claim here is a relation that should hold, with its books, and the list of contexts it was run in. This file lists
+the steps in the order you take them. Each came out of a failure recorded in `docs/ERRORS.md` or the ledger, and each
+is revised under rule 24. `docs/METHOD.md` sections 4, 9 and 10 hold the reasons and the project's cases.
 
 ## 1. Before any run
 
@@ -58,6 +59,12 @@ procedure, in the order you do it. `docs/METHOD.md` sections 4, 9 and 10 hold th
 21. **Never claim "impossible".** Say what was built, how it was checked, and which outputs agree with known techniques.
     Agreeing outputs never make two methods one: name what each takes as primitive.
 22. **Prior art, named,** and the narrow claim of what is new. Not finding it is not proof it does not exist.
+23. **Agreeing outputs are written as agreement.** Say which outputs agree, on which inputs, and what each method takes
+    as primitive. A difference in kind needs the same kind of warrant: the derivation order each runs, or an input where
+    their outputs part (rigor `docs/RIGOR.md` rule 10, `docs/IDENTITY_VECTOR.md`). `tools/idlint.py` checks the wording.
+24. **A rule here is revised only with the case that moved it.** These rules are records of failures, and none is prior
+    to the checks it came from. A revision keeps every old check passing or names the case that retired it; a change
+    with nothing under it is theta (rigor `docs/RIGOR.md` rule 11).
 
 ## 5. The ledger
 

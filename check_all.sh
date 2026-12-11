@@ -21,6 +21,10 @@ run "agreeing outputs are not one method (tools/idlint.py)"     python3 tools/id
 run "identity lint catches its planted sentences"               python3 tools/idlint.py --plant
 printf 'The sweep is known else''where as backpropagation.\n' > /tmp/_id_plant.md
 if python3 tools/idlint.py /tmp/_id_plant.md >/dev/null 2>&1; then bad "identity lint catches a planted file"; else ok "identity lint catches a planted file"; fi
+run "identity lint pinned to its recorded version"             python3 tools/idlint_pin.py
+run "identity lint pin catches an unrecorded edit"             python3 tools/idlint_pin.py --plant
+run "set -e gates: no check whose failure they cannot see"     python3 tools/shlint.py
+run "gate lint flags its planted lines"                        python3 tools/shlint.py --plant
 run "ledger chain (tools/ledger.py verify)"                     python3 tools/ledger.py verify
 cp ledger/ledger.jsonl /tmp/_led_plant.jsonl; python3 tools/ledger.py add self "plant" --ledger /tmp/_led_plant.jsonl >/dev/null
 python3 tools/ledger.py add self "plant 2" --ledger /tmp/_led_plant.jsonl >/dev/null; sed -i '1s/"text": "/"text": "EDITED /' /tmp/_led_plant.jsonl
